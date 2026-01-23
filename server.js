@@ -44,10 +44,12 @@ app.post("/api/simular", (req, res) => {
         table
     });
 });
-    app.get("/api/simular", (req, res) => {
+app.get("/api/simular", (req, res) => {
     res.send("API de Simulação de Financiamento");
 });
 
-app.listen(3000, () =>
-    console.log("🚀 API rodando em http://localhost:3000")
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () =>
+    console.log(`🚀 API rodando em ${PORT}`)
 );
